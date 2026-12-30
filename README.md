@@ -67,7 +67,6 @@ Data cleanup · automation · lightweight web utilities · developer tooling.
 
 ---
 
-<br/>
 
 ## 📊 Activity
 
@@ -96,7 +95,7 @@ Data cleanup · automation · lightweight web utilities · developer tooling.
 
 ---
 
-<br/>
+
 
 ## 📬 Contact
 
@@ -112,7 +111,6 @@ Data cleanup · automation · lightweight web utilities · developer tooling.
 
 </div>
 
-<br/>
-<br/>
+
 
 <img src="assets/footer.svg" alt="" width="100%" />
