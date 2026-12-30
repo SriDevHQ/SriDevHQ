@@ -31,9 +31,8 @@ Data cleanup · automation · lightweight web utilities · developer tooling.
 <br/>
 <br/>
 
----
 
-<br/>
+
 
 ## 🧰 Tech Stack
 
@@ -65,7 +64,7 @@ Data cleanup · automation · lightweight web utilities · developer tooling.
 <br/>
 <br/>
 
----
+
 
 
 ## 📊 Activity
@@ -92,9 +91,6 @@ Data cleanup · automation · lightweight web utilities · developer tooling.
 
 <br/>
 <br/>
-
----
-
 
 
 ## 📬 Contact
