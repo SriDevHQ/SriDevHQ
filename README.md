@@ -1,30 +1,34 @@
-# Srikar Tipirneni
+# Sri
 
-I build small, practical tools that remove manual work: scripts for repetitive tasks, data cleanup pipelines, and lightweight web utilities.
+**Developer · Automation & Data Tooling**
 
-Open to collaboration.
+I build small, practical tools that remove manual work: scripts for repetitive tasks, data cleanup pipelines, and lightweight web utilities. Open to collaboration.
 
-## What I work on
+---
 
-- **Automation** — scripts that replace repetitive manual steps.
-- **Data cleanup** — turning messy spreadsheets and exports into reliable datasets.
-- **Web utilities** — small internal tools with minimal dependencies.
-- **Developer tooling** — CLIs and helpers for everyday workflows.
+### What I work on
 
-## Tools I use
+- **Automation** — scripts that replace repetitive manual steps
+- **Data cleanup** — turning messy spreadsheets and exports into reliable datasets
+- **Web utilities** — small internal tools with minimal dependencies
+- **Developer tooling** — CLIs and helpers for everyday workflows
 
-Python, JavaScript, TypeScript, HTML/CSS, Bash, SQL (PostgreSQL, MySQL, SQLite), Git, Node.js.
+### Tools
 
-## Projects
+`Python` · `JavaScript` · `TypeScript` · `HTML / CSS` · `Bash` · `PostgreSQL` · `MySQL` · `SQLite` · `Git` · `Node.js`
 
-See [github.com/SriDevHQ?tab=repositories](https://github.com/SriDevHQ?tab=repositories) for the full list. The pinned repositories are the ones worth reading first.
+### Projects
 
-## Contact
+Full list on [**GitHub**](https://github.com/SriDevHQ?tab=repositories) — the pinned repositories are the ones worth reading first.
 
-- Email: [tipirnenisrikardev@gmail.com](mailto:tipirnenisrikardev@gmail.com)
-- GitHub: [@SriDevHQ](https://github.com/SriDevHQ)
-- LinkedIn: [tipirneni-srikar-953a96408](https://www.linkedin.com/in/tipirneni-srikar-953a96408)
+### Contact
 
-## License
+- **Email** — [**tipirnenisrikardev@gmail.com**](mailto:tipirnenisrikardev@gmail.com)
+- **GitHub** — [**@SriDevHQ**](https://github.com/SriDevHQ)
+- **LinkedIn** — [**tipirneni-srikar-953a96408**](https://www.linkedin.com/in/tipirneni-srikar-953a96408)
 
-Code in my public repositories is licensed under GPL-3.0 unless stated otherwise.
+---
+
+### Contributions
+
+<img src="https://ghchart.rshah.org/2ea44f/SriDevHQ" alt="Sri's GitHub contribution graph" width="100%" />
