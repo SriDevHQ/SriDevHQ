@@ -9,7 +9,7 @@ I'm a software engineer. I build tools that make life easier and help people get
 ### What I work on
 
 - **Building software that helps people** — small, focused tools that solve real problems and make everyday work easier
-- **Working with AI** — using AI as an engineering partner to design, write, and ship better code, faster
+
 - **Open source** — always ready to collaborate on projects that make a difference
 - **Clean engineering** — simple code, minimal dependencies, things built to last
 
