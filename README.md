@@ -2,16 +2,16 @@
 
 **Developer · Automation & Data Tooling**
 
-I build small, practical tools that remove manual work: scripts for repetitive tasks, data cleanup pipelines, and lightweight web utilities. Open to collaboration.
+I'm a software engineer. I build tools that make life easier and help people get more done — with AI as a daily partner. Always open to open source collaboration.
 
 ---
 
 ### What I work on
 
-- **Automation** — scripts that replace repetitive manual steps
-- **Data cleanup** — turning messy spreadsheets and exports into reliable datasets
-- **Web utilities** — small internal tools with minimal dependencies
-- **Developer tooling** — CLIs and helpers for everyday workflows
+- **Building software that helps people** — small, focused tools that solve real problems and make everyday work easier
+- **Working with AI** — using AI as an engineering partner to design, write, and ship better code, faster
+- **Open source** — always ready to collaborate on projects that make a difference
+- **Clean engineering** — simple code, minimal dependencies, things built to last
 
 ### Tools
 
